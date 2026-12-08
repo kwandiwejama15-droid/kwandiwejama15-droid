@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm KJ 👋
 
-<!--
-**kwandiwejama15-droid/kwandiwejama15-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fraud and risk analyst based in South Africa, working in **device-financing fraud operations** — fraud detection, investigation, and rule development.
 
-Here are some ideas to get you started:
+- 🔎 **Certified Fraud Examiner (CFE) candidate** — 3 of 4 exams passed.
+- 🛠️ I build fraud-detection logic: syndicate/ring detection, identity-verification anomaly checks, and SMS-phishing (smishing) scoring.
+- 🔐 Interested in AI-assisted security research and **authorised** bug-bounty / vulnerability disclosure.
+- 🌍 Focused on building a safer digital economy in South Africa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured work
+- **[fraud-detection-portfolio](https://github.com/kwandiwejama15-droid/fraud-detection-portfolio)** — three worked fraud-detection examples on fully synthetic data (no real customer or company data).
+
+*All public code uses synthetic data only. Any security testing I reference is done on authorised targets or with permission.*
